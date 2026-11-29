@@ -1,0 +1,2106 @@
+{
+  "test_calls": 1890,
+  "groups": "Exact zero and nonzero recorded increments, excluding the first observation of every call",
+  "mean_error": "Mean forecast minus observed event rate",
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 72641,
+  "fixed_budget_paths_per_origin": 2048,
+  "fixed_budget_sample_per_call": 32,
+  "fixed_budget_seed": 39817,
+  "fixed_budget_simulation_device": "cuda",
+  "fixed_budgets": {
+    "origins": 60463,
+    "by_horizon": {
+      "1": {
+        "150": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 6528,
+            "observed": 0.8532218010717554,
+            "predicted": 0.8492990344284379,
+            "brier": 0.01031158577511405,
+            "mean_error": -0.003922766643317468,
+            "mean_error_call_bootstrap_95": [
+              -0.0060887733354639964,
+              -0.001577955257140754
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 581,
+                "observed": 0.0,
+                "predicted": 0.0018034675379409745
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 104,
+                "observed": 0.0,
+                "predicted": 0.0070802472860512925
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 193,
+                "observed": 0.010362694300518135,
+                "predicted": 0.02382643047986962
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 74,
+                "observed": 0.10810810810810811,
+                "predicted": 0.07297199343817136
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 89,
+                "observed": 0.15730337078651685,
+                "predicted": 0.14336998400399537
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 83,
+                "observed": 0.3614457831325301,
+                "predicted": 0.28700851748847345
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 87,
+                "observed": 0.6206896551724138,
+                "predicted": 0.67710637184516
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 260,
+                "observed": 0.95,
+                "predicted": 0.9003782857140065
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 6180,
+                "observed": 0.9988673139158576,
+                "predicted": 0.9962161940604497
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 44813,
+            "observed": 0.8485382110126486,
+            "predicted": 0.8461094547854993,
+            "brier": 0.008353707498992155,
+            "mean_error": -0.002428756227149373,
+            "mean_error_call_bootstrap_95": [
+              -0.003607479183978783,
+              -0.0013108311451671924
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 4774,
+                "observed": 0.0018852115626309175,
+                "predicted": 0.0012705999097710847
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 552,
+                "observed": 0.010869565217391304,
+                "predicted": 0.007136173715682454
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 1010,
+                "observed": 0.026732673267326732,
+                "predicted": 0.024748421390737938
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 533,
+                "observed": 0.07129455909943715,
+                "predicted": 0.07222856263441348
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 588,
+                "observed": 0.10374149659863946,
+                "predicted": 0.14383458558173395
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 564,
+                "observed": 0.22872340425531915,
+                "predicted": 0.320504381741007
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 550,
+                "observed": 0.7490909090909091,
+                "predicted": 0.677965224585865
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 1489,
+                "observed": 0.9408999328408327,
+                "predicted": 0.9005346226054706
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 42752,
+                "observed": 0.9994854041916168,
+                "predicted": 0.997195865703986
+              }
+            ]
+          }
+        },
+        "200": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 1269,
+            "observed": 0.16586067180760686,
+            "predicted": 0.16497991641346638,
+            "brier": 0.03892026143667465,
+            "mean_error": -0.0008807553941404559,
+            "mean_error_call_bootstrap_95": [
+              -0.005472138478257883,
+              0.0035541400681087924
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 4193,
+                "observed": 0.0009539709038874314,
+                "predicted": 0.001288103171142519
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 613,
+                "observed": 0.01794453507340946,
+                "predicted": 0.006942814321538376
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 814,
+                "observed": 0.044226044226044224,
+                "predicted": 0.02358726479576168
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 253,
+                "observed": 0.10276679841897234,
+                "predicted": 0.07128818892789347
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 295,
+                "observed": 0.1694915254237288,
+                "predicted": 0.1427115773616955
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 258,
+                "observed": 0.3372093023255814,
+                "predicted": 0.2931260452419405
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 243,
+                "observed": 0.6460905349794238,
+                "predicted": 0.6919154186609862
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 392,
+                "observed": 0.8163265306122449,
+                "predicted": 0.8890532698073661
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 590,
+                "observed": 0.9796610169491525,
+                "predicted": 0.9847418133355793
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 7725,
+            "observed": 0.1462735741876846,
+            "predicted": 0.15041317389008788,
+            "brier": 0.029930782551302274,
+            "mean_error": 0.004139599702403253,
+            "mean_error_call_bootstrap_95": [
+              0.002130354958185663,
+              0.006158733379156394
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 32126,
+                "observed": 0.0014318620432048808,
+                "predicted": 0.0010058269418004957
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 2565,
+                "observed": 0.011306042884990253,
+                "predicted": 0.007097108170539292
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 4933,
+                "observed": 0.02452868437056558,
+                "predicted": 0.02397078167104155
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 1919,
+                "observed": 0.06513809275664409,
+                "predicted": 0.07187216799573343
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 1720,
+                "observed": 0.12151162790697674,
+                "predicted": 0.1433823577938124
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 1842,
+                "observed": 0.2725298588490771,
+                "predicted": 0.3195058209901476
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 1763,
+                "observed": 0.6483267158252978,
+                "predicted": 0.6798224759626316
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 2587,
+                "observed": 0.8739853111712408,
+                "predicted": 0.8890120169182598
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 3357,
+                "observed": 0.97974381888591,
+                "predicted": 0.9840286606397586
+              }
+            ]
+          }
+        },
+        "250": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 175,
+            "observed": 0.022872827081427266,
+            "predicted": 0.021633474780971565,
+            "brier": 0.00818647768880271,
+            "mean_error": -0.0012393523004556974,
+            "mean_error_call_bootstrap_95": [
+              -0.003264157825013077,
+              0.0006625079366907003
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 6990,
+                "observed": 0.0012875536480686696,
+                "predicted": 0.0004071784155174599
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 132,
+                "observed": 0.030303030303030304,
+                "predicted": 0.007190897610308224
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 259,
+                "observed": 0.05791505791505792,
+                "predicted": 0.022475154153204162
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 65,
+                "observed": 0.15384615384615385,
+                "predicted": 0.070822258561448
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 32,
+                "observed": 0.15625,
+                "predicted": 0.13691170440863387
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 21,
+                "observed": 0.19047619047619047,
+                "predicted": 0.25634667105824566
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 19,
+                "observed": 0.6842105263157895,
+                "predicted": 0.7042568824907436
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 34,
+                "observed": 0.5588235294117647,
+                "predicted": 0.877572986984057
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 99,
+                "observed": 0.9696969696969697,
+                "predicted": 0.9930809217164669
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 383,
+            "observed": 0.0072521396652276,
+            "predicted": 0.00953016462100504,
+            "brier": 0.002572714377295709,
+            "mean_error": 0.00227802495577744,
+            "mean_error_call_bootstrap_95": [
+              0.001766927423558633,
+              0.002834789400028897
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 49763,
+                "observed": 0.00010047625746036212,
+                "predicted": 0.0002599838675158162
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 744,
+                "observed": 0.0013440860215053765,
+                "predicted": 0.007149280120826809
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 1384,
+                "observed": 0.00939306358381503,
+                "predicted": 0.022791925510081613
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 271,
+                "observed": 0.04797047970479705,
+                "predicted": 0.07134344207439096
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 132,
+                "observed": 0.09090909090909091,
+                "predicted": 0.14057749781913792
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 92,
+                "observed": 0.16304347826086957,
+                "predicted": 0.267390320076441
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 72,
+                "observed": 0.4861111111111111,
+                "predicted": 0.6919872116018517
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 91,
+                "observed": 0.7252747252747253,
+                "predicted": 0.890341263620063
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 263,
+                "observed": 0.8479087452471483,
+                "predicted": 0.9892473051840406
+              }
+            ]
+          }
+        },
+        "300": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 104,
+            "observed": 0.013592994379819631,
+            "predicted": 0.011778011101019907,
+            "brier": 0.003985282493854292,
+            "mean_error": -0.0018149832787997234,
+            "mean_error_call_bootstrap_95": [
+              -0.003103702112922565,
+              -0.0005542926306283983
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 7403,
+                "observed": 0.00135080372821829,
+                "predicted": 0.00011972132459568567
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 58,
+                "observed": 0.034482758620689655,
+                "predicted": 0.007007568289933578
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 64,
+                "observed": 0.0625,
+                "predicted": 0.023643302506223634
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 22,
+                "observed": 0.13636363636363635,
+                "predicted": 0.07190709771574115
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 9,
+                "observed": 0.4444444444444444,
+                "predicted": 0.1392620635100366
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 9,
+                "observed": 0.3333333333333333,
+                "predicted": 0.26325032228772394
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 7,
+                "observed": 0.8571428571428571,
+                "predicted": 0.7445090997790128
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 17,
+                "observed": 0.7647058823529411,
+                "predicted": 0.89500974662611
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 62,
+                "observed": 0.9516129032258065,
+                "predicted": 0.9947799779626436
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 163,
+            "observed": 0.0030864197530864196,
+            "predicted": 0.0039807564782205485,
+            "brier": 0.0010872442611006938,
+            "mean_error": 0.0008943367251341284,
+            "mean_error_call_bootstrap_95": [
+              0.0005922685511458827,
+              0.001217536850578996
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 52003,
+                "observed": 1.9229659827317653e-05,
+                "predicted": 8.714530738946648e-05
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 239,
+                "observed": 0.0,
+                "predicted": 0.006952409002244877
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 249,
+                "observed": 0.012048192771084338,
+                "predicted": 0.021794241055628504
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 51,
+                "observed": 0.09803921568627451,
+                "predicted": 0.07327443880038398
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 36,
+                "observed": 0.08333333333333333,
+                "predicted": 0.13684147352126136
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 40,
+                "observed": 0.2,
+                "predicted": 0.3141454499357114
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 35,
+                "observed": 0.42857142857142855,
+                "predicted": 0.6742081586152628
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 37,
+                "observed": 0.6486486486486487,
+                "predicted": 0.886654545395238
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 122,
+                "observed": 0.8524590163934426,
+                "predicted": 0.9916302522872926
+              }
+            ]
+          }
+        }
+      },
+      "5": {
+        "150": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 6678,
+            "observed": 0.8728270814272644,
+            "predicted": 0.8674031453200562,
+            "brier": 0.013776126865810263,
+            "mean_error": -0.005423936107208208,
+            "mean_error_call_bootstrap_95": [
+              -0.008569731269642483,
+              -0.0025723293415087075
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 205,
+                "observed": 0.004878048780487805,
+                "predicted": 0.002110327743902439
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 82,
+                "observed": 0.012195121951219513,
+                "predicted": 0.00743140243902439
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 380,
+                "observed": 0.021052631578947368,
+                "predicted": 0.023249897203947368
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 103,
+                "observed": 0.08737864077669903,
+                "predicted": 0.07167779126213593
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 94,
+                "observed": 0.22340425531914893,
+                "predicted": 0.14923225565159576
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 165,
+                "observed": 0.3575757575757576,
+                "predicted": 0.3374585700757576
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 99,
+                "observed": 0.7171717171717171,
+                "predicted": 0.6225783222853535
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 170,
+                "observed": 0.9294117647058824,
+                "predicted": 0.8955336626838235
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 6353,
+                "observed": 0.9995277821501652,
+                "predicted": 0.997270144272391
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 45664,
+            "observed": 0.8646519730364312,
+            "predicted": 0.8629951618624792,
+            "brier": 0.012274195761840596,
+            "mean_error": -0.0016568111739519427,
+            "mean_error_call_bootstrap_95": [
+              -0.0033214161921856357,
+              -2.4698056940166828e-05
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 1677,
+                "observed": 0.002385211687537269,
+                "predicted": 0.0018986774187537269
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 749,
+                "observed": 0.010680907877169559,
+                "predicted": 0.007639091705607477
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 2632,
+                "observed": 0.03115501519756839,
+                "predicted": 0.02174075975968845
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 604,
+                "observed": 0.07119205298013245,
+                "predicted": 0.07138849725786424
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 577,
+                "observed": 0.12131715771230503,
+                "predicted": 0.14542318836655113
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 1130,
+                "observed": 0.3035398230088496,
+                "predicted": 0.3392305897400443
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 706,
+                "observed": 0.6416430594900849,
+                "predicted": 0.6396532788155099
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 992,
+                "observed": 0.9435483870967742,
+                "predicted": 0.8990340694304435
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 43745,
+                "observed": 0.9995428048919877,
+                "predicted": 0.9979786864034461
+              }
+            ]
+          }
+        },
+        "200": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 1687,
+            "observed": 0.22049405306495884,
+            "predicted": 0.22006180513576656,
+            "brier": 0.049345813628318747,
+            "mean_error": -0.00043224792919226244,
+            "mean_error_call_bootstrap_95": [
+              -0.005943373374211,
+              0.004931698552878514
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 2031,
+                "observed": 0.0009847365829640572,
+                "predicted": 0.002019960148941408
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 695,
+                "observed": 0.0028776978417266188,
+                "predicted": 0.007380423785971223
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 1999,
+                "observed": 0.02451225612806403,
+                "predicted": 0.023406967155452728
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 427,
+                "observed": 0.08196721311475409,
+                "predicted": 0.07146402041861827
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 400,
+                "observed": 0.1125,
+                "predicted": 0.142607421875
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 585,
+                "observed": 0.35213675213675216,
+                "predicted": 0.3305572248931624
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 316,
+                "observed": 0.6740506329113924,
+                "predicted": 0.6342881601068038
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 379,
+                "observed": 0.8786279683377308,
+                "predicted": 0.8924505792381267
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 819,
+                "observed": 0.9792429792429792,
+                "predicted": 0.9866452991452992
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 10627,
+            "observed": 0.20122320684692874,
+            "predicted": 0.2058867402738724,
+            "brier": 0.045138442646343854,
+            "mean_error": 0.004663533426943687,
+            "mean_error_call_bootstrap_95": [
+              0.0016354506586734434,
+              0.007779663567626758
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 14984,
+                "observed": 0.0009343299519487453,
+                "predicted": 0.0018600569774426055
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 5323,
+                "observed": 0.0061995115536351685,
+                "predicted": 0.007395493319086981
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 13104,
+                "observed": 0.022206959706959708,
+                "predicted": 0.02174811543708028
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 2881,
+                "observed": 0.07948628948281847,
+                "predicted": 0.07208478636975009
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 2793,
+                "observed": 0.10597923379878267,
+                "predicted": 0.14429436453857858
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 3989,
+                "observed": 0.28703935823514665,
+                "predicted": 0.32726080706317373
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 2251,
+                "observed": 0.6423811639271435,
+                "predicted": 0.6450208327548868
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 2471,
+                "observed": 0.9040874140024282,
+                "predicted": 0.892902394336807
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 5016,
+                "observed": 0.9846491228070176,
+                "predicted": 0.9861699397864334
+              }
+            ]
+          }
+        },
+        "250": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 269,
+            "observed": 0.03515880277087963,
+            "predicted": 0.033216463227846035,
+            "brier": 0.01657269259961255,
+            "mean_error": -0.0019423395430335903,
+            "mean_error_call_bootstrap_95": [
+              -0.005356367590684763,
+              0.0011852585795893357
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 4919,
+                "observed": 0.0012197601138442774,
+                "predicted": 0.001439233552297215
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 1262,
+                "observed": 0.004754358161648178,
+                "predicted": 0.007285140773573693
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 863,
+                "observed": 0.030127462340672075,
+                "predicted": 0.017794258763035923
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 163,
+                "observed": 0.12269938650306748,
+                "predicted": 0.07331408167177914
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 170,
+                "observed": 0.17647058823529413,
+                "predicted": 0.14171932444852942
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 109,
+                "observed": 0.3944954128440367,
+                "predicted": 0.3043873638188073
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 17,
+                "observed": 0.4117647058823529,
+                "predicted": 0.6138269761029411
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 41,
+                "observed": 0.7317073170731707,
+                "predicted": 0.8908393673780488
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 107,
+                "observed": 0.9439252336448598,
+                "predicted": 0.9937299211448598
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 693,
+            "observed": 0.013122017723244717,
+            "predicted": 0.018105164013387107,
+            "brier": 0.007453696371831289,
+            "mean_error": 0.004983146290142392,
+            "mean_error_call_bootstrap_95": [
+              0.004153887697686464,
+              0.005858653221616991
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 39150,
+                "observed": 0.0007407407407407407,
+                "predicted": 0.0014598549249680715
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 7390,
+                "observed": 0.005548037889039242,
+                "predicted": 0.0069781931875845735
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 3526,
+                "observed": 0.01559841179807147,
+                "predicted": 0.020012191798425977
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 907,
+                "observed": 0.03307607497243661,
+                "predicted": 0.07293425268743109
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 849,
+                "observed": 0.071849234393404,
+                "predicted": 0.1412840934187279
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 506,
+                "observed": 0.21541501976284586,
+                "predicted": 0.2990008569046443
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 84,
+                "observed": 0.5238095238095238,
+                "predicted": 0.6302664620535714
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 102,
+                "observed": 0.6764705882352942,
+                "predicted": 0.8943254059436274
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 298,
+                "observed": 0.8557046979865772,
+                "predicted": 0.9910241453439598
+              }
+            ]
+          }
+        },
+        "300": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 165,
+            "observed": 0.021565808391059992,
+            "predicted": 0.01628769932035028,
+            "brier": 0.01056305178940304,
+            "mean_error": -0.005278109070709711,
+            "mean_error_call_bootstrap_95": [
+              -0.007998133018790363,
+              -0.002842873120997937
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 6903,
+                "observed": 0.0020281037230189774,
+                "predicted": 0.0006886724974648704
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 144,
+                "observed": 0.041666666666666664,
+                "predicted": 0.007168240017361111
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 346,
+                "observed": 0.06936416184971098,
+                "predicted": 0.023331658688583817
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 82,
+                "observed": 0.14634146341463414,
+                "predicted": 0.06797232278963415
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 47,
+                "observed": 0.2978723404255319,
+                "predicted": 0.14526886635638298
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 37,
+                "observed": 0.35135135135135137,
+                "predicted": 0.30072846283783783
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 6,
+                "observed": 0.6666666666666666,
+                "predicted": 0.5725911458333334
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 15,
+                "observed": 0.7333333333333333,
+                "predicted": 0.8890625
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 71,
+                "observed": 0.9436619718309859,
+                "predicted": 0.9923731844190141
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 305,
+            "observed": 0.005775202605468454,
+            "predicted": 0.006820719160654775,
+            "brier": 0.0035256558472953276,
+            "mean_error": 0.0010455165551863212,
+            "mean_error_call_bootstrap_95": [
+              0.000545682670233176,
+              0.0015593769388584306
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 49205,
+                "observed": 0.0003658164820648308,
+                "predicted": 0.0005148958280408496
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 905,
+                "observed": 0.0077348066298342545,
+                "predicted": 0.0072378927831491715
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 1868,
+                "observed": 0.0208779443254818,
+                "predicted": 0.023715883046707707
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 329,
+                "observed": 0.0851063829787234,
+                "predicted": 0.0687734493731003
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 168,
+                "observed": 0.19642857142857142,
+                "predicted": 0.13705008370535715
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 108,
+                "observed": 0.21296296296296297,
+                "predicted": 0.30704300491898145
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 50,
+                "observed": 0.34,
+                "predicted": 0.645234375
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 42,
+                "observed": 0.5714285714285714,
+                "predicted": 0.8822777157738095
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 137,
+                "observed": 0.8467153284671532,
+                "predicted": 0.991970090100365
+              }
+            ]
+          }
+        }
+      },
+      "10": {
+        "150": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 6746,
+            "observed": 0.8817148085217619,
+            "predicted": 0.8769037927027513,
+            "brier": 0.015807015773377814,
+            "mean_error": -0.004811015819010587,
+            "mean_error_call_bootstrap_95": [
+              -0.007997908251696315,
+              -0.0016937007763705135
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 90,
+                "observed": 0.0,
+                "predicted": 0.002907986111111111
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 76,
+                "observed": 0.013157894736842105,
+                "predicted": 0.007317793996710526
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 337,
+                "observed": 0.03857566765578635,
+                "predicted": 0.029821378894658752
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 158,
+                "observed": 0.08227848101265822,
+                "predicted": 0.06895891020569621
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 107,
+                "observed": 0.1308411214953271,
+                "predicted": 0.14812719042056074
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 192,
+                "observed": 0.3489583333333333,
+                "predicted": 0.3335673014322917
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 151,
+                "observed": 0.7218543046357616,
+                "predicted": 0.6456533267798014
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 148,
+                "observed": 0.9527027027027027,
+                "predicted": 0.9025746938344594
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 6392,
+                "observed": 0.9993742177722152,
+                "predicted": 0.9975686007656055
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 46174,
+            "observed": 0.8743088691963947,
+            "predicted": 0.8723146472836429,
+            "brier": 0.01438418222829843,
+            "mean_error": -0.001994221912751837,
+            "mean_error_call_bootstrap_95": [
+              -0.004043440834551714,
+              0.00011381755910408428
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 759,
+                "observed": 0.005270092226613966,
+                "predicted": 0.0025623507493412385
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 533,
+                "observed": 0.009380863039399626,
+                "predicted": 0.0073434568480300185
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 2653,
+                "observed": 0.03241613267998492,
+                "predicted": 0.029299083584621185
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 919,
+                "observed": 0.088139281828074,
+                "predicted": 0.06876264536860718
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 801,
+                "observed": 0.10362047440699126,
+                "predicted": 0.14361625604712858
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 1251,
+                "observed": 0.31414868105515587,
+                "predicted": 0.3457796262989608
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 972,
+                "observed": 0.6676954732510288,
+                "predicted": 0.6442700295781894
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 916,
+                "observed": 0.9606986899563319,
+                "predicted": 0.8966864040324781
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 44008,
+                "observed": 0.9996591528812943,
+                "predicted": 0.998152535387742
+              }
+            ]
+          }
+        },
+        "200": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 1913,
+            "observed": 0.25003267546725916,
+            "predicted": 0.25592134351310286,
+            "brier": 0.05744219340462885,
+            "mean_error": 0.005888668045843681,
+            "mean_error_call_bootstrap_95": [
+              -0.000522819690800957,
+              0.012310541027469734
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 994,
+                "observed": 0.001006036217303823,
+                "predicted": 0.0029203541561871227
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 696,
+                "observed": 0.0014367816091954023,
+                "predicted": 0.007183206492456897
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 2148,
+                "observed": 0.014432029795158287,
+                "predicted": 0.027025048737197393
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 826,
+                "observed": 0.07263922518159806,
+                "predicted": 0.06912135385139226
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 514,
+                "observed": 0.1303501945525292,
+                "predicted": 0.14406956772859922
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 753,
+                "observed": 0.301460823373174,
+                "predicted": 0.3345718687749004
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 451,
+                "observed": 0.6851441241685144,
+                "predicted": 0.6448733716740577
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 373,
+                "observed": 0.9061662198391421,
+                "predicted": 0.894861134383378
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 896,
+                "observed": 0.9810267857142857,
+                "predicted": 0.9870561872209821
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 12356,
+            "observed": 0.23396197833825647,
+            "predicted": 0.24375638504565725,
+            "brier": 0.055716901825728096,
+            "mean_error": 0.00979440670740078,
+            "mean_error_call_bootstrap_95": [
+              0.005868691817403068,
+              0.01366940788056471
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 7140,
+                "observed": 0.0016806722689075631,
+                "predicted": 0.0027492149203431375
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 4359,
+                "observed": 0.003670566643725625,
+                "predicted": 0.007333740178366598
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 16046,
+                "observed": 0.018135360837591923,
+                "predicted": 0.026650126491804812
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 5062,
+                "observed": 0.060647965231133937,
+                "predicted": 0.06923976673622086
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 3650,
+                "observed": 0.12547945205479452,
+                "predicted": 0.14383160316780821
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 5377,
+                "observed": 0.2674353728845081,
+                "predicted": 0.33191228990375676
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 3085,
+                "observed": 0.6492706645056726,
+                "predicted": 0.6433785263877634
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 2501,
+                "observed": 0.9236305477808876,
+                "predicted": 0.8923973379398241
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 5592,
+                "observed": 0.9873032904148784,
+                "predicted": 0.9866164484419707
+              }
+            ]
+          }
+        },
+        "250": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 324,
+            "observed": 0.04234740556789962,
+            "predicted": 0.04337789535273167,
+            "brier": 0.02182346371291837,
+            "mean_error": 0.0010304897848320482,
+            "mean_error_call_bootstrap_95": [
+              -0.0028711682253624894,
+              0.004621434733219762
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 3213,
+                "observed": 0.0009337068160597573,
+                "predicted": 0.0020511459792250234
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 1031,
+                "observed": 0.006789524733268671,
+                "predicted": 0.007350266731328807
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 2647,
+                "observed": 0.018133736305251228,
+                "predicted": 0.020313754368152626
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 170,
+                "observed": 0.11764705882352941,
+                "predicted": 0.06932444852941176
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 215,
+                "observed": 0.17209302325581396,
+                "predicted": 0.14520803052325582
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 198,
+                "observed": 0.31313131313131315,
+                "predicted": 0.29833244554924243
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 25,
+                "observed": 0.48,
+                "predicted": 0.5937109375
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 42,
+                "observed": 0.7380952380952381,
+                "predicted": 0.8975074404761905
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 110,
+                "observed": 0.9454545454545454,
+                "predicted": 0.9939319957386363
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 1045,
+            "observed": 0.019787169582670606,
+            "predicted": 0.02714256466333409,
+            "brier": 0.012949827204398528,
+            "mean_error": 0.007355395080663485,
+            "mean_error_call_bootstrap_95": [
+              0.0060298335034579915,
+              0.008600508739459592
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 23007,
+                "observed": 0.0010866258095362281,
+                "predicted": 0.0019770010553853174
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 8363,
+                "observed": 0.004902546932918809,
+                "predicted": 0.007475204677597752
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 17764,
+                "observed": 0.012947534339112813,
+                "predicted": 0.018495562698786872
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 1070,
+                "observed": 0.056074766355140186,
+                "predicted": 0.07147387923481309
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 1101,
+                "observed": 0.07720254314259764,
+                "predicted": 0.145017757294505
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 956,
+                "observed": 0.19665271966527198,
+                "predicted": 0.29084401150627615
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 139,
+                "observed": 0.5179856115107914,
+                "predicted": 0.6044113927607914
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 98,
+                "observed": 0.7346938775510204,
+                "predicted": 0.8946508290816326
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 314,
+                "observed": 0.8662420382165605,
+                "predicted": 0.9905111713773885
+              }
+            ]
+          }
+        },
+        "300": {
+          "after_zero": {
+            "origins": 7651,
+            "events": 201,
+            "observed": 0.026271075676382174,
+            "predicted": 0.021256731656809566,
+            "brier": 0.013527932782186244,
+            "mean_error": -0.005014344019572605,
+            "mean_error_call_bootstrap_95": [
+              -0.00825337385741309,
+              -0.0020869126249786324
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 5678,
+                "observed": 0.0015850651637900669,
+                "predicted": 0.0014845366711430082
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 1047,
+                "observed": 0.011461318051575931,
+                "predicted": 0.00691708452722063
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 488,
+                "observed": 0.05327868852459016,
+                "predicted": 0.02321837378329918
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 179,
+                "observed": 0.10614525139664804,
+                "predicted": 0.06997424930167598
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 101,
+                "observed": 0.18811881188118812,
+                "predicted": 0.1376179610148515
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 61,
+                "observed": 0.45901639344262296,
+                "predicted": 0.3023101306352459
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 11,
+                "observed": 0.7272727272727273,
+                "predicted": 0.5977450284090909
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 13,
+                "observed": 0.8461538461538461,
+                "predicted": 0.9029822716346154
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 73,
+                "observed": 0.9452054794520548,
+                "predicted": 0.9925152504280822
+              }
+            ]
+          },
+          "after_nonzero": {
+            "origins": 52812,
+            "events": 497,
+            "observed": 0.00941073998333712,
+            "predicted": 0.010651478431156745,
+            "brier": 0.006752671617039729,
+            "mean_error": 0.0012407384478196244,
+            "mean_error_call_bootstrap_95": [
+              0.0003884141015651029,
+              0.002053532683758953
+            ],
+            "reliability": [
+              {
+                "lower": 0.0,
+                "upper": 0.005,
+                "origins": 43087,
+                "observed": 0.0017406642374730196,
+                "predicted": 0.0014935261795901316
+              },
+              {
+                "lower": 0.005,
+                "upper": 0.01,
+                "origins": 5208,
+                "observed": 0.006528417818740399,
+                "predicted": 0.006737212431595622
+              },
+              {
+                "lower": 0.01,
+                "upper": 0.05,
+                "origins": 2693,
+                "observed": 0.02005198663200891,
+                "predicted": 0.023495520794652804
+              },
+              {
+                "lower": 0.05,
+                "upper": 0.1,
+                "origins": 977,
+                "observed": 0.05629477993858751,
+                "predicted": 0.07088074542604914
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "origins": 416,
+                "observed": 0.14423076923076922,
+                "predicted": 0.13758145845853365
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.5,
+                "origins": 188,
+                "observed": 0.2872340425531915,
+                "predicted": 0.3017656042220745
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.8,
+                "origins": 57,
+                "observed": 0.3333333333333333,
+                "predicted": 0.6478378563596491
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.95,
+                "origins": 47,
+                "observed": 0.574468085106383,
+                "predicted": 0.8862096908244681
+              },
+              {
+                "lower": 0.95,
+                "upper": 1.0,
+                "origins": 139,
+                "observed": 0.8561151079136691,
+                "predicted": 0.9929392423561151
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "relative_budget": {
+    "horizon": 10,
+    "rise_ms": 100.0,
+    "origins": 6838114,
+    "raw": {
+      "after_zero": {
+        "origins": 871960,
+        "events": 19655,
+        "observed": 0.02254117161337676,
+        "predicted": 0.010393140034611519,
+        "brier": 0.02050272399467409,
+        "mean_error": -0.01214803157876524,
+        "mean_error_call_bootstrap_95": [
+          -0.015317872381189914,
+          -0.00899251313153983
+        ],
+        "reliability": [
+          {
+            "lower": 0.0,
+            "upper": 0.005,
+            "origins": 411256,
+            "observed": 0.0014565137043593285,
+            "predicted": 0.0016293019742836166
+          },
+          {
+            "lower": 0.005,
+            "upper": 0.01,
+            "origins": 339271,
+            "observed": 0.007713597684446946,
+            "predicted": 0.0068199319911230625
+          },
+          {
+            "lower": 0.01,
+            "upper": 0.05,
+            "origins": 52764,
+            "observed": 0.04857478583882951,
+            "predicted": 0.022450621599834963
+          },
+          {
+            "lower": 0.05,
+            "upper": 0.1,
+            "origins": 68669,
+            "observed": 0.20207080341930128,
+            "predicted": 0.07126873009931126
+          }
+        ]
+      },
+      "after_nonzero": {
+        "origins": 5966154,
+        "events": 46328,
+        "observed": 0.0077651364681501685,
+        "predicted": 0.008214663720307594,
+        "brier": 0.007419748090269266,
+        "mean_error": 0.00044952725215742446,
+        "mean_error_call_bootstrap_95": [
+          -0.00026420808283390487,
+          0.001126610011993365
+        ],
+        "reliability": [
+          {
+            "lower": 0.0,
+            "upper": 0.005,
+            "origins": 3400520,
+            "observed": 0.0013915518803006598,
+            "predicted": 0.0020306996297377875
+          },
+          {
+            "lower": 0.005,
+            "upper": 0.01,
+            "origins": 1954395,
+            "observed": 0.005854497171759035,
+            "predicted": 0.005835070316820987
+          },
+          {
+            "lower": 0.01,
+            "upper": 0.05,
+            "origins": 292839,
+            "observed": 0.023019474865028224,
+            "predicted": 0.023965765515399508
+          },
+          {
+            "lower": 0.05,
+            "upper": 0.1,
+            "origins": 317921,
+            "observed": 0.07348366418072415,
+            "predicted": 0.07424725153096329
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "origins": 476,
+            "observed": 0.10714285714285714,
+            "predicted": 0.1615953727984615
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.5,
+            "origins": 3,
+            "observed": 0.0,
+            "predicted": 0.2303992058682549
+          }
+        ]
+      }
+    },
+    "calibrated": {
+      "after_zero": {
+        "origins": 871960,
+        "events": 19655,
+        "observed": 0.02254117161337676,
+        "predicted": 0.011972767384908139,
+        "brier": 0.020060908960632524,
+        "mean_error": -0.010568404228468619,
+        "mean_error_call_bootstrap_95": [
+          -0.013586646451959714,
+          -0.00758966898748822
+        ],
+        "reliability": [
+          {
+            "lower": 0.0,
+            "upper": 0.005,
+            "origins": 440417,
+            "observed": 0.0017006609644950126,
+            "predicted": 0.001487362201138625
+          },
+          {
+            "lower": 0.005,
+            "upper": 0.01,
+            "origins": 311397,
+            "observed": 0.00805081616072088,
+            "predicted": 0.006477710978408872
+          },
+          {
+            "lower": 0.01,
+            "upper": 0.05,
+            "origins": 45272,
+            "observed": 0.04464127937798198,
+            "predicted": 0.02170700375485414
+          },
+          {
+            "lower": 0.05,
+            "upper": 0.1,
+            "origins": 45062,
+            "observed": 0.20454041098930362,
+            "predicted": 0.08357578265694092
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "origins": 29812,
+            "observed": 0.17311820743324835,
+            "predicted": 0.10126001250454691
+          }
+        ]
+      },
+      "after_nonzero": {
+        "origins": 5966154,
+        "events": 46328,
+        "observed": 0.0077651364681501685,
+        "predicted": 0.009255854014356524,
+        "brier": 0.007452017059706631,
+        "mean_error": 0.0014907175462063554,
+        "mean_error_call_bootstrap_95": [
+          0.0008084591882138595,
+          0.002134147630985215
+        ],
+        "reliability": [
+          {
+            "lower": 0.0,
+            "upper": 0.005,
+            "origins": 4458490,
+            "observed": 0.00209420678301398,
+            "predicted": 0.0023666549961294334
+          },
+          {
+            "lower": 0.005,
+            "upper": 0.01,
+            "origins": 901413,
+            "observed": 0.007682383102972777,
+            "predicted": 0.00595102505047275
+          },
+          {
+            "lower": 0.01,
+            "upper": 0.05,
+            "origins": 248937,
+            "observed": 0.021230271112771506,
+            "predicted": 0.023329006559934053
+          },
+          {
+            "lower": 0.05,
+            "upper": 0.1,
+            "origins": 153219,
+            "observed": 0.04184859580078189,
+            "predicted": 0.07602631225832684
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "origins": 203657,
+            "observed": 0.08996990037170341,
+            "predicted": 0.10677486363466664
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.5,
+            "origins": 438,
+            "observed": 0.1050228310502283,
+            "predicted": 0.23797859929308454
+          }
+        ]
+      }
+    }
+  }
+}

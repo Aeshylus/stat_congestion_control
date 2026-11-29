@@ -1,0 +1,477 @@
+{
+  "interval_s": 0.06,
+  "evaluation_s": 180,
+  "propagation_s": 0.06,
+  "threshold_ms": 200.0,
+  "horizon_steps": 1,
+  "targets": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "minimum_rate_bps": 50000,
+  "maximum_rate_bps": 5000000,
+  "rate_increment_bps": 40000,
+  "fixed_rate_bps": 1200000.0,
+  "measurement_resolution_ms": 0.001,
+  "summaries": {
+    "fixed_rate": {
+      "all": {
+        "realized_exceedance": 0.27253333333333335,
+        "goodput_Mbps": 1.1957686847198206,
+        "mean_delay_ms": 682.2444159555557
+      },
+      "slow": {
+        "realized_exceedance": 0.2819333333333333,
+        "goodput_Mbps": 1.1952182039232764,
+        "mean_delay_ms": 1247.7720461333333
+      },
+      "medium": {
+        "realized_exceedance": 0.36633333333333334,
+        "goodput_Mbps": 1.1920878502362076,
+        "mean_delay_ms": 663.6344113333337
+      },
+      "fast": {
+        "realized_exceedance": 0.16933333333333334,
+        "goodput_Mbps": 1.199999999999978,
+        "mean_delay_ms": 135.32679040000002
+      }
+    },
+    "0.05": {
+      "all": {
+        "realized_exceedance": 0.16275555555555557,
+        "goodput_Mbps": 1.4750505797921105,
+        "mean_delay_ms": 180.55152904444444
+      },
+      "slow": {
+        "realized_exceedance": 0.13033333333333336,
+        "goodput_Mbps": 1.7838397781447082,
+        "mean_delay_ms": 147.75235393333332
+      },
+      "medium": {
+        "realized_exceedance": 0.19380000000000003,
+        "goodput_Mbps": 1.4608500625097511,
+        "mean_delay_ms": 262.2550848666666
+      },
+      "fast": {
+        "realized_exceedance": 0.16413333333333333,
+        "goodput_Mbps": 1.1804618987218718,
+        "mean_delay_ms": 131.6471483333333
+      }
+    },
+    "0.1": {
+      "all": {
+        "realized_exceedance": 0.16686666666666664,
+        "goodput_Mbps": 1.460939053240172,
+        "mean_delay_ms": 179.19946224444448
+      },
+      "slow": {
+        "realized_exceedance": 0.13713333333333333,
+        "goodput_Mbps": 1.7294893258085278,
+        "mean_delay_ms": 139.92829986666663
+      },
+      "medium": {
+        "realized_exceedance": 0.19633333333333333,
+        "goodput_Mbps": 1.4681406474872056,
+        "mean_delay_ms": 264.5959824666669
+      },
+      "fast": {
+        "realized_exceedance": 0.1671333333333333,
+        "goodput_Mbps": 1.1851871864247832,
+        "mean_delay_ms": 133.07410439999992
+      }
+    },
+    "0.2": {
+      "all": {
+        "realized_exceedance": 0.1726,
+        "goodput_Mbps": 1.4599637815173723,
+        "mean_delay_ms": 189.41990433333325
+      },
+      "slow": {
+        "realized_exceedance": 0.14413333333333334,
+        "goodput_Mbps": 1.728998041864557,
+        "mean_delay_ms": 169.6759565999999
+      },
+      "medium": {
+        "realized_exceedance": 0.20260000000000003,
+        "goodput_Mbps": 1.4543512247389747,
+        "mean_delay_ms": 263.36736526666664
+      },
+      "fast": {
+        "realized_exceedance": 0.17106666666666664,
+        "goodput_Mbps": 1.196542077948585,
+        "mean_delay_ms": 135.21639113333322
+      }
+    }
+  },
+  "runs": {
+    "fixed_rate": {
+      "random_fast-run1": {
+        "realized_exceedance": 0.168,
+        "goodput_Mbps": 1.1999999999999778,
+        "mean_delay_ms": 135.02155366666665,
+        "intervals": 3000
+      },
+      "random_fast-run2": {
+        "realized_exceedance": 0.16733333333333333,
+        "goodput_Mbps": 1.1999999999999778,
+        "mean_delay_ms": 142.45649566666663,
+        "intervals": 3000
+      },
+      "random_fast-run3": {
+        "realized_exceedance": 0.142,
+        "goodput_Mbps": 1.1999999999999764,
+        "mean_delay_ms": 119.27407033333319,
+        "intervals": 3000
+      },
+      "random_fast-run4": {
+        "realized_exceedance": 0.20066666666666666,
+        "goodput_Mbps": 1.1999999999999782,
+        "mean_delay_ms": 146.40129633333345,
+        "intervals": 3000
+      },
+      "random_fast-run5": {
+        "realized_exceedance": 0.16866666666666666,
+        "goodput_Mbps": 1.19999999999998,
+        "mean_delay_ms": 133.4805360000002,
+        "intervals": 3000
+      },
+      "random_medium-run1": {
+        "realized_exceedance": 0.48933333333333334,
+        "goodput_Mbps": 1.1999999999999937,
+        "mean_delay_ms": 1047.4199803333345,
+        "intervals": 3000
+      },
+      "random_medium-run2": {
+        "realized_exceedance": 0.318,
+        "goodput_Mbps": 1.1842993112312497,
+        "mean_delay_ms": 430.52709900000025,
+        "intervals": 3000
+      },
+      "random_medium-run3": {
+        "realized_exceedance": 0.301,
+        "goodput_Mbps": 1.1999999999999718,
+        "mean_delay_ms": 560.831991333334,
+        "intervals": 3000
+      },
+      "random_medium-run4": {
+        "realized_exceedance": 0.2823333333333333,
+        "goodput_Mbps": 1.199999999999995,
+        "mean_delay_ms": 389.066625,
+        "intervals": 3000
+      },
+      "random_medium-run5": {
+        "realized_exceedance": 0.441,
+        "goodput_Mbps": 1.176139939949827,
+        "mean_delay_ms": 890.3263609999996,
+        "intervals": 3000
+      },
+      "random_slow-run1": {
+        "realized_exceedance": 0.326,
+        "goodput_Mbps": 1.1999999999999809,
+        "mean_delay_ms": 1126.731127333333,
+        "intervals": 3000
+      },
+      "random_slow-run2": {
+        "realized_exceedance": 0.194,
+        "goodput_Mbps": 1.1760910196165115,
+        "mean_delay_ms": 708.5189680000001,
+        "intervals": 3000
+      },
+      "random_slow-run3": {
+        "realized_exceedance": 0.4816666666666667,
+        "goodput_Mbps": 1.1999999999999664,
+        "mean_delay_ms": 2108.028156333332,
+        "intervals": 3000
+      },
+      "random_slow-run4": {
+        "realized_exceedance": 0.186,
+        "goodput_Mbps": 1.199999999999968,
+        "mean_delay_ms": 1832.5828476666672,
+        "intervals": 3000
+      },
+      "random_slow-run5": {
+        "realized_exceedance": 0.222,
+        "goodput_Mbps": 1.1999999999999544,
+        "mean_delay_ms": 462.99913133333365,
+        "intervals": 3000
+      }
+    },
+    "0.05": {
+      "random_fast-run1": {
+        "realized_exceedance": 0.16733333333333333,
+        "goodput_Mbps": 1.2247776148521201,
+        "mean_delay_ms": 131.13408399999986,
+        "intervals": 3000
+      },
+      "random_fast-run2": {
+        "realized_exceedance": 0.14866666666666667,
+        "goodput_Mbps": 1.2464235743995786,
+        "mean_delay_ms": 121.87044733333336,
+        "intervals": 3000
+      },
+      "random_fast-run3": {
+        "realized_exceedance": 0.156,
+        "goodput_Mbps": 1.1882085473017887,
+        "mean_delay_ms": 126.44949700000015,
+        "intervals": 3000
+      },
+      "random_fast-run4": {
+        "realized_exceedance": 0.18266666666666667,
+        "goodput_Mbps": 1.1165822229289915,
+        "mean_delay_ms": 148.85611133333327,
+        "intervals": 3000
+      },
+      "random_fast-run5": {
+        "realized_exceedance": 0.166,
+        "goodput_Mbps": 1.1263175341268803,
+        "mean_delay_ms": 129.92560199999983,
+        "intervals": 3000
+      },
+      "random_medium-run1": {
+        "realized_exceedance": 0.22933333333333333,
+        "goodput_Mbps": 1.269284400437495,
+        "mean_delay_ms": 381.99592866666706,
+        "intervals": 3000
+      },
+      "random_medium-run2": {
+        "realized_exceedance": 0.16466666666666666,
+        "goodput_Mbps": 1.5900518146021128,
+        "mean_delay_ms": 164.38266133333303,
+        "intervals": 3000
+      },
+      "random_medium-run3": {
+        "realized_exceedance": 0.198,
+        "goodput_Mbps": 1.7110126146724094,
+        "mean_delay_ms": 338.58807833333316,
+        "intervals": 3000
+      },
+      "random_medium-run4": {
+        "realized_exceedance": 0.16733333333333333,
+        "goodput_Mbps": 1.4104185501443898,
+        "mean_delay_ms": 178.83072666666692,
+        "intervals": 3000
+      },
+      "random_medium-run5": {
+        "realized_exceedance": 0.20966666666666667,
+        "goodput_Mbps": 1.3234829326923487,
+        "mean_delay_ms": 247.47802933333318,
+        "intervals": 3000
+      },
+      "random_slow-run1": {
+        "realized_exceedance": 0.144,
+        "goodput_Mbps": 1.7337601559420626,
+        "mean_delay_ms": 198.5982189999999,
+        "intervals": 3000
+      },
+      "random_slow-run2": {
+        "realized_exceedance": 0.117,
+        "goodput_Mbps": 2.057436067246795,
+        "mean_delay_ms": 170.2585673333336,
+        "intervals": 3000
+      },
+      "random_slow-run3": {
+        "realized_exceedance": 0.16066666666666668,
+        "goodput_Mbps": 1.2452473874212584,
+        "mean_delay_ms": 120.603723,
+        "intervals": 3000
+      },
+      "random_slow-run4": {
+        "realized_exceedance": 0.11633333333333333,
+        "goodput_Mbps": 1.9249019826291127,
+        "mean_delay_ms": 108.76663733333312,
+        "intervals": 3000
+      },
+      "random_slow-run5": {
+        "realized_exceedance": 0.11366666666666667,
+        "goodput_Mbps": 1.957853297484313,
+        "mean_delay_ms": 140.53462300000007,
+        "intervals": 3000
+      }
+    },
+    "0.1": {
+      "random_fast-run1": {
+        "realized_exceedance": 0.16933333333333334,
+        "goodput_Mbps": 1.226878297239077,
+        "mean_delay_ms": 133.14372366666657,
+        "intervals": 3000
+      },
+      "random_fast-run2": {
+        "realized_exceedance": 0.15033333333333335,
+        "goodput_Mbps": 1.2438216075550428,
+        "mean_delay_ms": 122.09104966666646,
+        "intervals": 3000
+      },
+      "random_fast-run3": {
+        "realized_exceedance": 0.15933333333333333,
+        "goodput_Mbps": 1.1901797069692917,
+        "mean_delay_ms": 127.66825033333352,
+        "intervals": 3000
+      },
+      "random_fast-run4": {
+        "realized_exceedance": 0.187,
+        "goodput_Mbps": 1.1282992908183347,
+        "mean_delay_ms": 151.02582766666634,
+        "intervals": 3000
+      },
+      "random_fast-run5": {
+        "realized_exceedance": 0.16966666666666666,
+        "goodput_Mbps": 1.13675702954217,
+        "mean_delay_ms": 131.44167066666668,
+        "intervals": 3000
+      },
+      "random_medium-run1": {
+        "realized_exceedance": 0.23566666666666666,
+        "goodput_Mbps": 1.2753960259685233,
+        "mean_delay_ms": 389.4126163333338,
+        "intervals": 3000
+      },
+      "random_medium-run2": {
+        "realized_exceedance": 0.164,
+        "goodput_Mbps": 1.6301241754584723,
+        "mean_delay_ms": 170.27029300000015,
+        "intervals": 3000
+      },
+      "random_medium-run3": {
+        "realized_exceedance": 0.201,
+        "goodput_Mbps": 1.7084685810788631,
+        "mean_delay_ms": 341.5123703333337,
+        "intervals": 3000
+      },
+      "random_medium-run4": {
+        "realized_exceedance": 0.16966666666666666,
+        "goodput_Mbps": 1.4047657564551708,
+        "mean_delay_ms": 174.5900616666667,
+        "intervals": 3000
+      },
+      "random_medium-run5": {
+        "realized_exceedance": 0.21133333333333335,
+        "goodput_Mbps": 1.3219486984749995,
+        "mean_delay_ms": 247.19457099999997,
+        "intervals": 3000
+      },
+      "random_slow-run1": {
+        "realized_exceedance": 0.15066666666666667,
+        "goodput_Mbps": 1.698442197249897,
+        "mean_delay_ms": 169.8996496666666,
+        "intervals": 3000
+      },
+      "random_slow-run2": {
+        "realized_exceedance": 0.11833333333333333,
+        "goodput_Mbps": 2.028923924064256,
+        "mean_delay_ms": 144.63621099999995,
+        "intervals": 3000
+      },
+      "random_slow-run3": {
+        "realized_exceedance": 0.16633333333333333,
+        "goodput_Mbps": 1.2407126612777164,
+        "mean_delay_ms": 117.77600466666658,
+        "intervals": 3000
+      },
+      "random_slow-run4": {
+        "realized_exceedance": 0.12533333333333332,
+        "goodput_Mbps": 1.772728106479058,
+        "mean_delay_ms": 107.81146899999993,
+        "intervals": 3000
+      },
+      "random_slow-run5": {
+        "realized_exceedance": 0.125,
+        "goodput_Mbps": 1.9066397399717103,
+        "mean_delay_ms": 159.51816500000007,
+        "intervals": 3000
+      }
+    },
+    "0.2": {
+      "random_fast-run1": {
+        "realized_exceedance": 0.17433333333333334,
+        "goodput_Mbps": 1.2179722899889747,
+        "mean_delay_ms": 134.5152559999999,
+        "intervals": 3000
+      },
+      "random_fast-run2": {
+        "realized_exceedance": 0.15766666666666668,
+        "goodput_Mbps": 1.2849276007382244,
+        "mean_delay_ms": 126.82014866666664,
+        "intervals": 3000
+      },
+      "random_fast-run3": {
+        "realized_exceedance": 0.162,
+        "goodput_Mbps": 1.1828742388395468,
+        "mean_delay_ms": 128.37038866666668,
+        "intervals": 3000
+      },
+      "random_fast-run4": {
+        "realized_exceedance": 0.18866666666666668,
+        "goodput_Mbps": 1.1440935024812475,
+        "mean_delay_ms": 152.5126179999996,
+        "intervals": 3000
+      },
+      "random_fast-run5": {
+        "realized_exceedance": 0.17266666666666666,
+        "goodput_Mbps": 1.1528427576949314,
+        "mean_delay_ms": 133.8635443333333,
+        "intervals": 3000
+      },
+      "random_medium-run1": {
+        "realized_exceedance": 0.24333333333333335,
+        "goodput_Mbps": 1.2656835869585787,
+        "mean_delay_ms": 390.4622936666664,
+        "intervals": 3000
+      },
+      "random_medium-run2": {
+        "realized_exceedance": 0.17433333333333334,
+        "goodput_Mbps": 1.5601006305164624,
+        "mean_delay_ms": 163.43622599999998,
+        "intervals": 3000
+      },
+      "random_medium-run3": {
+        "realized_exceedance": 0.20466666666666666,
+        "goodput_Mbps": 1.739606135220068,
+        "mean_delay_ms": 345.42085033333365,
+        "intervals": 3000
+      },
+      "random_medium-run4": {
+        "realized_exceedance": 0.173,
+        "goodput_Mbps": 1.4074656613712497,
+        "mean_delay_ms": 171.09343633333327,
+        "intervals": 3000
+      },
+      "random_medium-run5": {
+        "realized_exceedance": 0.21766666666666667,
+        "goodput_Mbps": 1.2989001096285149,
+        "mean_delay_ms": 246.4240199999999,
+        "intervals": 3000
+      },
+      "random_slow-run1": {
+        "realized_exceedance": 0.154,
+        "goodput_Mbps": 1.6939140667874526,
+        "mean_delay_ms": 154.61666066666643,
+        "intervals": 3000
+      },
+      "random_slow-run2": {
+        "realized_exceedance": 0.12166666666666667,
+        "goodput_Mbps": 2.0278405769804357,
+        "mean_delay_ms": 143.6417379999998,
+        "intervals": 3000
+      },
+      "random_slow-run3": {
+        "realized_exceedance": 0.18466666666666667,
+        "goodput_Mbps": 1.230422472466492,
+        "mean_delay_ms": 289.45891766666665,
+        "intervals": 3000
+      },
+      "random_slow-run4": {
+        "realized_exceedance": 0.13433333333333333,
+        "goodput_Mbps": 1.7857025070461634,
+        "mean_delay_ms": 109.38303566666642,
+        "intervals": 3000
+      },
+      "random_slow-run5": {
+        "realized_exceedance": 0.126,
+        "goodput_Mbps": 1.9071105860422397,
+        "mean_delay_ms": 151.27943100000007,
+        "intervals": 3000
+      }
+    }
+  }
+}

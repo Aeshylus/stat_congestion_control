@@ -1,0 +1,199 @@
+{
+  "dataset": "testbed",
+  "nominal_step_ms": 60,
+  "threshold_ms": 100.0,
+  "horizon": 10,
+  "training_origins": 1450080,
+  "validation_origins": 74600,
+  "test_calls": 1890,
+  "test_origins": 6840004,
+  "test_events": 65995,
+  "test_event_rate": 0.009648386170534403,
+  "selected": "neural",
+  "validation_log_loss": {
+    "logistic": 0.03913684298417461,
+    "neural": 0.03274068443240594
+  },
+  "scores": {
+    "laplace_baseline": {
+      "brier": 0.009555295078770313,
+      "log_loss": 0.05437952269357173,
+      "mean_probability": 0.009632140196660949,
+      "average_precision": 0.009648386170534403,
+      "roc_auc": 0.5,
+      "reliability": [
+        {
+          "count": 6840004,
+          "prediction": 0.009632140196660949,
+          "observed": 0.009648386170534403
+        }
+      ],
+      "brier_gain": 0.0,
+      "brier_gain_ci95": [
+        0.0,
+        0.0
+      ],
+      "log_loss_gain": 0.0,
+      "log_loss_gain_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "constant_train_rate": {
+      "brier": 0.009556030859962957,
+      "log_loss": 0.05441590379557994,
+      "mean_probability": 0.01050631689286108,
+      "average_precision": 0.009648386170534403,
+      "roc_auc": 0.5,
+      "reliability": [
+        {
+          "count": 6840004,
+          "prediction": 0.01050631689286108,
+          "observed": 0.009648386170534403
+        }
+      ],
+      "brier_gain": -7.700245639497005e-05,
+      "brier_gain_ci95": [
+        -0.0003491261897029252,
+        0.0001383284228671785
+      ],
+      "log_loss_gain": -0.000669022091518201,
+      "log_loss_gain_ci95": [
+        -0.002920453949201568,
+        0.0011954482692081271
+      ]
+    },
+    "logistic": {
+      "brier": 0.008509326867590886,
+      "log_loss": 0.035788546482365666,
+      "mean_probability": 0.010187064659624462,
+      "average_precision": 0.2234256743832551,
+      "roc_auc": 0.9419657085308477,
+      "top_1pct": {
+        "call_origins": 68401,
+        "risk_cutoff": 0.17722264826297612,
+        "mean_probability": 0.38283395181783475,
+        "event_rate": 0.28138477507638776,
+        "fraction_of_events": 0.29164330631108415
+      },
+      "reliability": [
+        {
+          "count": 387279,
+          "prediction": 0.0007033208777016626,
+          "observed": 0.00043379579063156017
+        },
+        {
+          "count": 3541934,
+          "prediction": 0.0019737367603112816,
+          "observed": 0.0004963390057522246
+        },
+        {
+          "count": 2166531,
+          "prediction": 0.004781167234212103,
+          "observed": 0.002933260590316963
+        },
+        {
+          "count": 404781,
+          "prediction": 0.016691102025361223,
+          "observed": 0.0264735745995983
+        },
+        {
+          "count": 215008,
+          "prediction": 0.054567533985240425,
+          "observed": 0.08921528501265069
+        },
+        {
+          "count": 87335,
+          "prediction": 0.16642283975878408,
+          "observed": 0.17296616476784793
+        },
+        {
+          "count": 26488,
+          "prediction": 0.42074495256262145,
+          "observed": 0.29405768649954694
+        },
+        {
+          "count": 10648,
+          "prediction": 0.7409711604578256,
+          "observed": 0.46215251690458303
+        }
+      ],
+      "brier_gain": 0.10946477346401684,
+      "brier_gain_ci95": [
+        0.09281525764258686,
+        0.12542233976508524
+      ],
+      "log_loss_gain": 0.3418745750301285,
+      "log_loss_gain_ci95": [
+        0.32295696774801597,
+        0.3600118647138016
+      ]
+    },
+    "neural": {
+      "brier": 0.007548588591577084,
+      "log_loss": 0.030240157607847703,
+      "mean_probability": 0.009944026593958112,
+      "average_precision": 0.3398822706395731,
+      "roc_auc": 0.9589878054076353,
+      "top_1pct": {
+        "call_origins": 68401,
+        "risk_cutoff": 0.21930981382727566,
+        "mean_probability": 0.37528593359162615,
+        "event_rate": 0.3721144427713045,
+        "fraction_of_events": 0.3856807333888931
+      },
+      "reliability": [
+        {
+          "count": 4433918,
+          "prediction": 0.00037953591268293803,
+          "observed": 0.00035634398290631446
+        },
+        {
+          "count": 1162948,
+          "prediction": 0.0016780829864557177,
+          "observed": 0.0016157214252055982
+        },
+        {
+          "count": 531366,
+          "prediction": 0.005384914772332453,
+          "observed": 0.005229916855801839
+        },
+        {
+          "count": 290641,
+          "prediction": 0.017661758349063587,
+          "observed": 0.015944068455586102
+        },
+        {
+          "count": 235722,
+          "prediction": 0.05666141323458255,
+          "observed": 0.05242616302254351
+        },
+        {
+          "count": 145984,
+          "prediction": 0.16953690427315454,
+          "observed": 0.1696007781674704
+        },
+        {
+          "count": 32456,
+          "prediction": 0.40594978975341006,
+          "observed": 0.4062422972639882
+        },
+        {
+          "count": 6969,
+          "prediction": 0.7327754512238936,
+          "observed": 0.6917778734395179
+        }
+      ],
+      "brier_gain": 0.2100098919657304,
+      "brier_gain_ci95": [
+        0.19229647379162623,
+        0.22792380412169946
+      ],
+      "log_loss_gain": 0.443905424138222,
+      "log_loss_gain_ci95": [
+        0.4269315112433968,
+        0.46136453894595136
+      ]
+    }
+  }
+}
